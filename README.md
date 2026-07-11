@@ -221,7 +221,5 @@ IEEE Conference on Computer Vision and Pattern Recognition (CVPR).
 - Karthik — SE23UCSE104
 - Niyati — SE23UCSE128
 - Vikas — SE23UCSE114
-- Sai Sastha — SE23UCSE141
-- Siddharda — SE23UCSE143
 
 *Deep Neural Networks — CSE-2*
